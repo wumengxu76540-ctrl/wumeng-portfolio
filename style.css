@@ -44,10 +44,6 @@ body.album{background:#f1f5f3;color:#193c43}.album header,.album main,.album foo
 
 .quanta-original{font-size:13px;color:var(--muted);margin:-6px 0 18px}.quanta-original em{font-style:italic}
 .detail-copy a,.mother-credits dd a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.quanta-steps{list-style:none;counter-reset:qs;padding:0;margin:25px 0 10px;max-width:760px}
-.quanta-steps li{counter-increment:qs;display:grid;grid-template-columns:44px 1fr;column-gap:8px;border-top:1px solid var(--line);padding:14px 0;font-size:14px;line-height:1.6}
-.quanta-steps li::before{content:counter(qs,decimal-leading-zero);color:var(--muted);font-size:12px;grid-row:1 / span 2;padding-top:2px}
-.quanta-steps strong{font-weight:600;display:block;margin-bottom:2px}
 .quanta-credits{max-width:760px}.quanta-credits>div{grid-template-columns:200px 1fr;column-gap:16px}
 @media (max-width:700px){.quanta-credits>div{grid-template-columns:1fr;row-gap:4px}}
 .detail-lead+.detail-subtitle{margin-top:40px}
