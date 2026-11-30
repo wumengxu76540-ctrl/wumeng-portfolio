@@ -42,9 +42,10 @@ body.album{background:#f1f5f3;color:#193c43}.album header,.album main,.album foo
 
 .watching-documentation{margin:60px 0 70px}.watching-photo-gallery{display:grid;grid-template-columns:1fr;gap:40px;margin-top:26px;align-items:start}.watching-photo-gallery figure{margin:0}.watching-photo-gallery .watching-photo-3{grid-column:1/-1}.watching-photo-gallery a{display:block}.watching-photo-gallery img{display:block;width:100%;height:auto}.watching-photo-gallery figcaption{font-size:10px;line-height:1.7;color:var(--muted);margin-top:12px}.watching-photo-gallery .watching-photo-1{width:82%}.watching-photo-gallery .watching-photo-2{width:64%;justify-self:end}@media(max-width:600px){.watching-photo-gallery{grid-template-columns:1fr;gap:30px}.watching-documentation{margin:42px 0 48px}.watching-photo-gallery .watching-photo-1,.watching-photo-gallery .watching-photo-2{width:100%}}
 
+
 .quanta-original{font-size:13px;color:var(--muted);margin:-6px 0 18px}.quanta-original em{font-style:italic}
-.detail-copy a,.mother-credits dd a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#project-content:has(.quanta-original) .detail-copy a,.quanta-credits dd a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .quanta-credits{max-width:760px}.quanta-credits>div{grid-template-columns:200px 1fr;column-gap:16px}
 @media (max-width:700px){.quanta-credits>div{grid-template-columns:1fr;row-gap:4px}}
-.detail-lead+.detail-subtitle{margin-top:40px}
+.quanta-original~.detail-lead+.detail-subtitle{margin-top:40px}
 .quanta-poster{margin:30px 0 40px;max-width:440px}.quanta-poster img{display:block;width:100%;height:auto}.quanta-poster figcaption{font-size:11px;color:var(--muted);margin-top:10px}.quanta-poster figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}
