@@ -39,17 +39,21 @@ body.album.artist-journal{--paper:#fafaf9;--ink:#202521;--muted:#646c68;--accent
 }
 .echoes-card-laurel {
   position: absolute;
-  top: 4%;
-  right: 3%;
-  width: 35%;
-  aspect-ratio: 420 / 165;
-  overflow: hidden;
-  mask-image: radial-gradient(ellipse farthest-corner, black 64%, transparent 100%);
+  z-index: 1;
+  top: 5%;
+  right: 4%;
+  width: 34%;
+  pointer-events: none;
 }
 .album.artist-journal .album-gallery .echoes-card-laurel > img {
-  position: absolute;
-  width: 284.762%;
-  left: -175.24%;
-  top: 0;
-  transform: translateY(-2.8125%);
+  position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: none;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .35));
 }
+
+/* Laurels without a background box */
+.quanta-laurel { background: none; padding: 0; border-radius: 0; }
+.quanta-laurel img { filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .4)); }

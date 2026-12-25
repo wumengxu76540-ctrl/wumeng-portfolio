@@ -24,3 +24,8 @@
  .echoes-timeline li{grid-template-columns:1fr;gap:2px;padding-left:28px}
  .echoes-talk blockquote p{font-size:13px}
 }
+/* stills between sections, justified text */
+.echoes-still{margin:48px 0 8px}
+.echoes-still img{display:block;width:100%;height:auto}
+#project-content .echoes-lead{font-size:15px;line-height:1.9;color:var(--ink);margin-top:28px}
+#project-content:has(.echoes-timeline) .detail-copy,#project-content .echoes-talk blockquote p,#project-content .echoes-timeline p:not(.echoes-when),#project-content .echoes-selection span{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}

@@ -125,17 +125,18 @@ fr:{
 function renderEchoesStory(language){
  const m=echoesPage[language]||echoesPage.en,fr=language==='fr';
  const ps=a=>a.map(p=>`<p class="detail-copy">${p}</p>`).join('');
- const stills=`<section class="quanta-stills echoes-stills" aria-labelledby="echoes-stills-title"><h2 id="echoes-stills-title" class="detail-subtitle">${fr?'Photogrammes du film':'Film stills'}</h2><div class="quanta-stills-track" tabindex="0" aria-label="${fr?'Photogrammes du film':'Film stills'}">${echoesStills.map(([f,c])=>`<figure><img src="assets/${f}.webp" loading="lazy" decoding="async" alt="${c[language]||c.en}"></figure>`).join('')}</div><div class="quanta-stills-controls"><button type="button" data-quanta-step="-1" aria-label="${fr?'Image précédente':'Previous still'}" disabled>←</button><output aria-live="polite">1 / ${echoesStills.length}</output><button type="button" data-quanta-step="1" aria-label="${fr?'Image suivante':'Next still'}">→</button></div></section>`;
+ const still=(f,alt)=>`<figure class="echoes-still"><img src="assets/${f}.webp" alt="${alt}" loading="lazy" decoding="async"></figure>`;
+ const S=Object.fromEntries(echoesStills.map(([f,c])=>[f,c[language]||c.en]));
  const link=([h,l])=>h?(h.startsWith('#')?`<li><a href="${h}">${l} →</a></li>`:`<li><a href="${h}" target="_blank" rel="noopener">${l} ↗</a></li>`):`<li>${l}</li>`;
  return `<p class="eyebrow">${m.label}</p><h1 id="project-title" class="detail-title">${m.title}</h1><p class="quanta-original">${m.original}</p><div class="detail-meta">${m.meta.map(s=>`<span>${s}</span>`).join('')}</div>`+
  `<section class="quanta-selection echoes-selection"><a href="${ECHOES_LINKS.screening}" target="_blank" rel="noopener"><img src="assets/echoes-cover.webp" alt="${fr?'Affiche d’Échos avec le laurier de la sélection officielle':'Poster of Echoes with the official selection laurel'}" loading="lazy" decoding="async"><span>${m.selection}</span></a></section>`+
  `<figure class="mother-hero"><a href="assets/echoes-portrait.webp" target="_blank" rel="noopener"><img src="assets/echoes-portrait.webp" alt="${m.heroAlt}" fetchpriority="high"></a></figure>`+
- `<p class="detail-lead">${m.lead}</p>`+
+ `<p class="detail-copy echoes-lead">${m.lead}</p>`+
  `<section class="echoes-timeline-wrap"><h2 class="detail-subtitle">${m.timelineTitle}</h2><ol class="echoes-timeline">${m.timeline.map(([d,t,x])=>`<li><p class="echoes-when">${d}</p><div><h3>${t}</h3><p>${x}</p></div></li>`).join('')}</ol></section>`+
- `<h2 class="detail-subtitle">${m.filmTitle}</h2>${ps(m.film)}`+stills+
- `<h2 class="detail-subtitle">${m.themesTitle}</h2>${ps(m.themes)}`+
- `<h2 class="detail-subtitle">${m.talkTitle}</h2><div class="echoes-talk">${m.talk.map(p=>`<blockquote><p>${p}</p></blockquote>`).join('')}</div><p class="detail-copy echoes-note">${m.talkNote} <a href="${ECHOES_LINKS.talk}" target="_blank" rel="noopener">${fr?'Lire la transcription intégrale (chinois) ↗':'Read the full transcript (Chinese) ↗'}</a></p>`+
- `<h2 class="detail-subtitle">${m.workshopTitle}</h2>${ps(m.workshop)}`+
+ still('echoes-journey',S['echoes-journey'])+`<h2 class="detail-subtitle">${m.filmTitle}</h2>${ps(m.film)}`+
+ still('echoes-together',S['echoes-together'])+`<h2 class="detail-subtitle">${m.themesTitle}</h2>${ps(m.themes)}`+
+ still('echoes-night',S['echoes-night'])+`<h2 class="detail-subtitle">${m.talkTitle}</h2><div class="echoes-talk">${m.talk.map(p=>`<blockquote><p>${p}</p></blockquote>`).join('')}</div><p class="detail-copy echoes-note">${m.talkNote} <a href="${ECHOES_LINKS.talk}" target="_blank" rel="noopener">${fr?'Lire la transcription intégrale (chinois) ↗':'Read the full transcript (Chinese) ↗'}</a></p>`+
+ still('echoes-hat',S['echoes-hat'])+`<h2 class="detail-subtitle">${m.workshopTitle}</h2>${ps(m.workshop)}`+
  `<section class="mother-context"><h2 class="detail-subtitle">${m.creditsTitle}</h2><dl class="mother-credits quanta-credits">${m.credits.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></section>`+
  `<section class="echoes-links"><h2 class="detail-subtitle">${m.linksTitle}</h2><ul>${m.links.map(link).join('')}</ul></section>`+
  `<div class="detail-nav"><a href="#work">${m.back}</a><a href="${m.next[0]}">${m.next[1]}</a></div>`;
