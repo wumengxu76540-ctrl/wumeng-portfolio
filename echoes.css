@@ -59,3 +59,7 @@
 @media(prefers-reduced-motion:reduce){.echoes-track{scroll-behavior:auto}.echoes-hint{animation:none}}
 .echoes-inline{border-bottom:1px solid currentColor}
 .echoes-inline:hover{color:var(--accent)}
+.echoes-media:has(.echoes-extra)>a img{max-height:48vh}
+.echoes-extra{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.echoes-extra img{width:100%;height:auto;max-height:none;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:760px){.echoes-media:has(.echoes-extra)>a img{max-height:none}.echoes-extra{gap:8px;margin-top:8px}}
