@@ -50,3 +50,5 @@ body.album.artist-journal{--paper:#fafaf9;--ink:#202521;--muted:#646c68;--accent
 /* Laurels without a background box */
 .quanta-laurel { background: none; padding: 0; border-radius: 0; }
 .quanta-laurel img { filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .4)); }
+
+@media (max-width: 700px) { .echoes-card-laurel { width: 44%; top: 3%; right: 2%; } }
