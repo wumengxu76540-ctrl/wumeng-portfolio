@@ -25,3 +25,31 @@ body.album.artist-journal{--paper:#fafaf9;--ink:#202521;--muted:#646c68;--accent
 .quanta-selection { margin: 1.5rem 0; }
 .quanta-selection a { display: flex; align-items: center; gap: 1rem; }
 .quanta-selection img { width: clamp(4.5rem, 15vw, 7rem); height: auto; flex: none; }
+
+/* Homepage crop from the original Echoes poster. */
+.album.artist-journal .album-gallery .echoes-card-cover {
+  position: relative;
+  aspect-ratio: 2000 / 1077;
+  overflow: hidden;
+}
+.album.artist-journal .album-gallery .echoes-card-cover > img {
+  position: absolute;
+  top: 0;
+  transform: translateY(-41%);
+}
+.echoes-card-laurel {
+  position: absolute;
+  top: 4%;
+  right: 3%;
+  width: 35%;
+  aspect-ratio: 420 / 165;
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse farthest-corner, black 64%, transparent 100%);
+}
+.album.artist-journal .album-gallery .echoes-card-laurel > img {
+  position: absolute;
+  width: 284.762%;
+  left: -175.24%;
+  top: 0;
+  transform: translateY(-2.8125%);
+}
