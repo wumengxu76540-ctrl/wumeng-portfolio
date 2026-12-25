@@ -52,3 +52,100 @@ body.album.artist-journal{--paper:#fafaf9;--ink:#202521;--muted:#646c68;--accent
 .quanta-laurel img { filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .4)); }
 
 @media (max-width: 700px) { .echoes-card-laurel { width: 44%; top: 3%; right: 2%; } }
+
+/* Homepage keyword gallery */
+.album.artist-journal .keyword-gallery {
+  width: 100%;
+  max-width: 880px;
+  container-type: inline-size;
+}
+.album.artist-journal .keyword-gallery > .project { margin: 0 0 12px; }
+.album.artist-journal .keyword-gallery > .project > .project-image {
+  position: relative;
+  aspect-ratio: 1.86;
+  overflow: hidden;
+  isolation: isolate;
+}
+.album.artist-journal .keyword-gallery > .project > .project-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(var(--cover-brightness, .89));
+}
+.keyword-gallery .apu-project { --cover-brightness: .82; }
+.keyword-gallery .echo-project { --cover-brightness: .86; }
+.keyword-gallery .watching-project { --cover-brightness: .85; }
+.keyword-gallery :is(.quanta-project, .mother-project, .theatre-project) { --cover-brightness: .96; }
+.keyword-gallery .quanta-cover .quanta-laurel {
+  left: auto;
+  right: 4%;
+  top: 5%;
+  width: 30%;
+}
+.keyword-gallery .quanta-cover .quanta-laurel,
+.keyword-gallery .echoes-card-cover .echoes-card-laurel { z-index: 2; }
+.keyword-gallery .cover-keyword {
+  position: absolute;
+  z-index: 1;
+  left: 5%;
+  bottom: 8%;
+  max-width: 90%;
+  color: #fff;
+  opacity: .76;
+  font: 400 15cqw/.88 "Bodoni MT", Didot, Georgia, serif;
+  letter-spacing: -.055em;
+  text-shadow: 0 2px 6px #0005;
+}
+.keyword-gallery .cover-keyword > [lang] { display: none; }
+html[lang="en"] .keyword-gallery .cover-keyword > [lang="en"],
+html[lang="fr"] .keyword-gallery .cover-keyword > [lang="fr"] { display: block; }
+.keyword-gallery .quanta-project .cover-keyword { font-size: 14cqw; }
+.keyword-gallery .keyword-secondary {
+  display: block;
+  margin-top: .16em;
+  font-size: .39em;
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.keyword-gallery .echo-project .cover-keyword {
+  left: auto;
+  right: 5%;
+  bottom: 11%;
+  font-size: 19cqw;
+}
+.keyword-gallery .watching-project .cover-keyword { font-size: 11cqw; }
+.keyword-gallery :is(.apu-project, .sibiu-project, .theatre-project) .cover-keyword {
+  top: 7%;
+  right: 5%;
+  bottom: auto;
+  left: auto;
+  text-align: right;
+}
+.keyword-gallery :is(.watching-project, .sibiu-project, .theatre-project) .cover-keyword {
+  opacity: .94;
+  text-shadow: 0 2px 8px #0009;
+}
+.keyword-gallery :is(.apu-project, .sibiu-project, .watching-project) .project-image::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.keyword-gallery :is(.apu-project, .sibiu-project) .project-image::after {
+  inset: 0 0 40% 20%;
+  background: radial-gradient(ellipse at top right, rgba(9,18,20,.60), transparent 76%);
+}
+.keyword-gallery .watching-project .project-image::after {
+  inset: 50% 0 0;
+  background: linear-gradient(transparent, rgba(8,15,19,.78));
+}
+.keyword-gallery .cover-project-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .album.artist-journal .keyword-gallery > .project { margin-bottom: 8px; }
+}
