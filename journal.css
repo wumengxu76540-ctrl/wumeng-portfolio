@@ -29,20 +29,13 @@ body.album.artist-journal{--paper:#fafaf9;--ink:#202521;--muted:#646c68;--accent
 /* Homepage crop from the original Echoes poster. */
 .album.artist-journal .album-gallery .echoes-card-cover {
   position: relative;
-  aspect-ratio: 2000 / 1077;
-  overflow: hidden;
-}
-.album.artist-journal .album-gallery .echoes-card-cover > img {
-  position: absolute;
-  top: 0;
-  transform: translateY(-41%);
 }
 .echoes-card-laurel {
   position: absolute;
   z-index: 1;
-  top: 5%;
-  right: 4%;
-  width: 34%;
+  top: 4%;
+  right: 3%;
+  width: 32%;
   pointer-events: none;
 }
 .album.artist-journal .album-gallery .echoes-card-laurel > img {

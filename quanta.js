@@ -2,7 +2,7 @@ const QUANTA_URL="https://quantalacompagnie.fr/";
 const quantaLink=`<a href="${QUANTA_URL}" target="_blank" rel="noopener">QUANTA LA COMPAGNIE</a>`;
 const quantaFr={
  quantaTitle:"En attendant une meilleure phrase",
- journalQuantaMeta:"DOCUMENTAIRE · 2026 · HAUTS-DE-FRANCE",
+ journalQuantaMeta:"DOCUMENTAIRE · 2026 · HAUTS-DE-FRANCE · 6′59″ / 10′",
  journalQuanta:"Un court documentaire tourné pendant un mois aux côtés de QUANTA LA COMPAGNIE, une troupe de théâtre où travaillent cinq comédiens en situation de handicap. Des répétitions à la scène, d’un lycée aux ateliers avec des lycéens, le film suit deux comédiennes, Lucie Cazin et Laureline Gaumet, qui cherchent sans relâche une meilleure réplique.<br><br>Chercher une meilleure phrase, c’est aussi poursuivre ses rêves.<br><br>Sélection officielle en compétition à KLACH! 2027, dans le cadre de Paris Courts Devant. Projection le 20 janvier 2027 à 19 h au cinéma Les 7 Batignolles, Paris."
 };
 const quantaPage={
