@@ -18,7 +18,7 @@ en:{
  original:'A Film for My Mother',
  meta:['41′41″','Guiyang dialect · Chinese & English subtitles','Director, camera & editor'],
  heroAlt:'My mother and I smiling together at the camera',
- selection:'Official selection, Film for Mother 2026 (母亲影展), the motherhood film festival of CCD Workstation, Beijing. Online screening and post-screening talk on 10 April 2026.',
+ selection:'Official selection, Film for Mother 2026, the motherhood film festival of CCD Workstation, Beijing. Online screening and post-screening talk on 10 April 2026.',
  lead:'My first long documentary follows a trip my mother and I took to Thailand: her first time abroad, and our first long journey together. Along the way, two generations of women, two ideas of what a woman’s life should be, meet and answer each other.',
  timelineTitle:'Timeline',
  timeline:[
@@ -73,7 +73,7 @@ fr:{
  original:'A Film for My Mother',
  meta:['41′41″','Dialecte de Guiyang · sous-titres chinois et anglais','Réalisation, image et montage'],
  heroAlt:'Ma mère et moi souriant ensemble face à la caméra',
- selection:'Sélection officielle, Film for Mother 2026 (母亲影展), le festival de films sur la maternité du CCD Workstation, Pékin. Projection en ligne et discussion le 10 avril 2026.',
+ selection:'Sélection officielle, Film for Mother 2026, le festival de films sur la maternité du CCD Workstation, Pékin. Projection en ligne et discussion le 10 avril 2026.',
  lead:'Mon premier long documentaire suit un voyage que ma mère et moi avons fait en Thaïlande : sa première fois à l’étranger, et notre premier long voyage ensemble. En chemin, deux générations de femmes, deux idées de ce que doit être une vie de femme, se rencontrent et se répondent.',
  timelineTitle:'Chronologie',
  timeline:[
