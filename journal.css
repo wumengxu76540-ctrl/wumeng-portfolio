@@ -149,61 +149,41 @@ html[lang="fr"] .keyword-gallery .cover-keyword > [lang="fr"] { display: block; 
   .album.artist-journal .keyword-gallery > .project { margin-bottom: 8px; }
 }
 
-.album.artist-journal .portrait-contact {
+
+/* Homepage dates and bilingual contact card */
+.keyword-gallery .cover-date {
+  position: absolute;
+  z-index: 2;
+  right: 4%;
+  bottom: 3%;
+  color: #fff;
+  opacity: .68;
+  font: 500 clamp(9px, 1.35cqw, 12px)/1.15 Arial, sans-serif;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0 1px 3px #000, 0 1px 7px #000;
+}
+.cover-date [lang], .supplied-card .contact-language { display: none; }
+html[lang="en"] .cover-date [lang="en"],
+html[lang="fr"] .cover-date [lang="fr"] { display: inline; }
+html[lang="en"] .supplied-card [lang="en"],
+html[lang="fr"] .supplied-card [lang="fr"] { display: block; }
+.album.artist-journal .supplied-card {
   position: relative;
-  display: grid;
-  align-items: center;
-  justify-items: end;
   width: 100%;
   max-width: 880px;
-  min-height: 300px;
-  aspect-ratio: 1.86;
   margin: 0 auto clamp(48px, 8vw, 100px);
+}
+.supplied-card > img { width: 100%; height: auto; }
+.supplied-card .contact-description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
   overflow: hidden;
-  isolation: isolate;
-  container-type: inline-size;
-  background: #10191a;
+  clip-path: inset(50%);
 }
-.portrait-contact .contact-portrait {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-}
-.portrait-contact::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, transparent 47%, #10191ae6 74%);
-}
-.portrait-contact .portrait-contact-copy {
-  z-index: 1;
-  width: 40%;
-  margin: 0 5% 0 0;
-  padding-block: 22px;
-  color: #fff;
-}
-.album.artist-journal .portrait-contact .portrait-bio {
-  display: none;
-  margin: 0;
-  color: inherit;
-  font: 400 clamp(14px, 2.45cqw, 22px)/1.4 "Bodoni MT", Didot, Georgia, serif;
-}
-html[lang="en"] .album.artist-journal .portrait-bio[lang="en"],
-html[lang="fr"] .album.artist-journal .portrait-bio[lang="fr"] { display: block; }
-.portrait-links {
-  display: grid;
-  gap: 5px;
-  margin-top: 16px;
-  font-size: clamp(11px, 1.55cqw, 14px);
-  line-height: 1.4;
-  overflow-wrap: anywhere;
-}
-.portrait-links a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
-@media (max-width: 600px) {
-  .portrait-contact .contact-portrait { width: 67%; object-position: 45% 35%; }
-  .portrait-contact::after { background: linear-gradient(90deg, transparent 30%, #10191a 68%); }
-  .portrait-contact .portrait-contact-copy { width: 49%; margin-right: 4%; }
-}
+.supplied-card .contact-hotspot { position: absolute; left: 46%; width: 35%; height: 8%; }
+.supplied-card .contact-instagram { top: 63.6%; }
+.supplied-card .contact-email { top: 72%; }
+.supplied-card .contact-hotspot:focus-visible { outline: 2px solid #fff; }
