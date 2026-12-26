@@ -113,7 +113,6 @@ html[lang="fr"] .keyword-gallery .cover-keyword > [lang="fr"] { display: block; 
   bottom: 11%;
   font-size: 19cqw;
 }
-.keyword-gallery .watching-project .cover-keyword { font-size: 11cqw; }
 .keyword-gallery :is(.apu-project, .sibiu-project, .theatre-project) .cover-keyword {
   top: 7%;
   right: 5%;
@@ -148,4 +147,63 @@ html[lang="fr"] .keyword-gallery .cover-keyword > [lang="fr"] { display: block; 
 }
 @media (max-width: 600px) {
   .album.artist-journal .keyword-gallery > .project { margin-bottom: 8px; }
+}
+
+.album.artist-journal .portrait-contact {
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-items: end;
+  width: 100%;
+  max-width: 880px;
+  min-height: 300px;
+  aspect-ratio: 1.86;
+  margin: 0 auto clamp(48px, 8vw, 100px);
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+  background: #10191a;
+}
+.portrait-contact .contact-portrait {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.portrait-contact::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 47%, #10191ae6 74%);
+}
+.portrait-contact .portrait-contact-copy {
+  z-index: 1;
+  width: 40%;
+  margin: 0 5% 0 0;
+  padding-block: 22px;
+  color: #fff;
+}
+.album.artist-journal .portrait-contact .portrait-bio {
+  display: none;
+  margin: 0;
+  color: inherit;
+  font: 400 clamp(14px, 2.45cqw, 22px)/1.4 "Bodoni MT", Didot, Georgia, serif;
+}
+html[lang="en"] .album.artist-journal .portrait-bio[lang="en"],
+html[lang="fr"] .album.artist-journal .portrait-bio[lang="fr"] { display: block; }
+.portrait-links {
+  display: grid;
+  gap: 5px;
+  margin-top: 16px;
+  font-size: clamp(11px, 1.55cqw, 14px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.portrait-links a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 600px) {
+  .portrait-contact .contact-portrait { width: 67%; object-position: 45% 35%; }
+  .portrait-contact::after { background: linear-gradient(90deg, transparent 30%, #10191a 68%); }
+  .portrait-contact .portrait-contact-copy { width: 49%; margin-right: 4%; }
 }
