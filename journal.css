@@ -187,3 +187,8 @@ html[lang="fr"] .supplied-card [lang="fr"] { display: block; }
 .supplied-card .contact-instagram { top: 63.6%; }
 .supplied-card .contact-email { top: 72%; }
 .supplied-card .contact-hotspot:focus-visible { outline: 2px solid #fff; }
+
+/* Mirror only the QUANTA homepage photograph. */
+.album.artist-journal .keyword-gallery > .quanta-project > .quanta-cover > img {
+  transform: scaleX(-1);
+}
