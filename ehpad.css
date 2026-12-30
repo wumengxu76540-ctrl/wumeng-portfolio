@@ -1,0 +1,29 @@
+/* Ce qu'on peut encore saisir — EHPAD project page */
+#project-content .ehpad-lead{font-size:15px;line-height:1.9;color:var(--ink);margin-top:28px}
+#project-content:has(.ehpad-stories) .detail-copy,#project-content .ehpad-card p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.ehpad-stories .quanta-stills-track figure{display:flex;justify-content:center;padding:6px 0 10px}
+.ehpad-card{box-sizing:border-box;width:min(520px,100%);min-height:330px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 26px rgba(20,30,30,.07);padding:30px 34px 22px;display:flex;flex-direction:column}
+.ehpad-card-num{margin:0 0 14px;font-size:10px;letter-spacing:1px;color:var(--muted)}
+.ehpad-card h3{margin:0 0 14px;font:italic 400 22px/1.25 Georgia,'Times New Roman',serif;color:var(--ink)}
+.ehpad-card p{margin:0;font-size:14px;line-height:1.8;color:var(--ink)}
+.ehpad-card .ehpad-card-sign{margin-top:auto;padding-top:20px;font-size:10px;color:var(--muted);text-align:left}
+.ehpad-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:54px 0 10px;align-items:end}
+.ehpad-figure{margin:0}
+.ehpad-figure img{display:block;width:100%;height:auto}
+.ehpad-figure figcaption{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5}
+.ehpad-full{margin:54px 0 8px}
+.ehpad-label{margin:6px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}
+.ehpad-poem{margin:30px 0 10px;padding:26px 0 6px;border-top:1px solid var(--line);max-width:760px}
+.ehpad-poem-note{margin:0 0 16px;font-size:12px;color:var(--muted)}
+.ehpad-poem-cols{display:grid;grid-template-columns:1fr;gap:34px}
+.ehpad-poem.has-translation .ehpad-poem-cols{grid-template-columns:1fr 1fr}
+.ehpad-poem pre{margin:0;white-space:pre-wrap;font:italic 400 15px/1.75 Georgia,'Times New Roman',serif;color:var(--ink)}
+.ehpad-poem pre.ehpad-poem-en{font-size:13.5px;color:var(--muted)}
+.ehpad-quote{font:italic 400 17px/1.7 Georgia,'Times New Roman',serif!important;color:var(--ink)!important;border-left:2px solid var(--accent);padding-left:18px;text-align:left!important}
+@media(max-width:700px){
+ .ehpad-pair{grid-template-columns:1fr}
+ .ehpad-card{padding:24px 22px 18px;min-height:0}
+ .ehpad-card h3{font-size:19px}
+ .ehpad-card p{font-size:13px}
+ .ehpad-poem.has-translation .ehpad-poem-cols{grid-template-columns:1fr}
+}
